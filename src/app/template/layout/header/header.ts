@@ -80,8 +80,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router'
 })
 export class Header {
   protected readonly navLinks = [
-    { label: 'Gallery', path: '/gallery', exact: false },
-    { label: 'Categories', path: '/categories', exact: false },
-    { label: 'Places', path: '/places', exact: false },
+    { label: 'Gallery', path: '/pages/gallery', exact: false },
+    { label: 'Categories', path: '/pages/categories', exact: false },
+    { label: 'Places', path: '/pages/places', exact: false },
   ]
 }

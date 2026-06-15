@@ -1,10 +1,11 @@
-import { NgModule } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule } from '@angular/common'
+import { NgModule } from '@angular/core'
 
-import { TemplateRoutingModule } from './template-routing-module';
+import { CategoriesModule } from '../pages/categories/categories-module'
+import { TemplateRoutingModule } from './template-routing-module'
 
 @NgModule({
   declarations: [],
-  imports: [CommonModule, TemplateRoutingModule],
+  imports: [CommonModule, TemplateRoutingModule, CategoriesModule],
 })
 export class TemplateModule {}

@@ -6,6 +6,13 @@ const routes: Routes = [
   {
     path: '',
     component: Layout,
+    children: [
+      {
+        path: 'categories',
+        loadChildren: () =>
+          import('../pages/categories/categories-module').then((m) => m.CategoriesModule),
+      },
+    ],
   },
 ]
 

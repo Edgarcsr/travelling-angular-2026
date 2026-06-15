@@ -2,7 +2,7 @@ import { Routes } from '@angular/router'
 
 export const routes: Routes = [
   {
-    path: 'page',
+    path: 'pages',
     loadChildren: () =>
       import('./template/template-routing-module').then((m) => m.TemplateRoutingModule),
   },
