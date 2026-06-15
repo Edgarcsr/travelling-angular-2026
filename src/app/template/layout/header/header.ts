@@ -55,16 +55,21 @@ import { RouterLink, RouterLinkActive } from '@angular/router'
             >
               <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
             </svg>
-            <div class="bg-gray-700 rounded-full p-1">
+            <div class="bg-gray-700 text-white rounded-full p-1">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
                 viewBox="0 0 24 24"
-                fill="white"
-                class="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-user-round-icon lucide-user-round"
               >
-                <path
-                  d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
-                />
+                <circle cx="12" cy="8" r="5" />
+                <path d="M20 21a8 8 0 0 0-16 0" />
               </svg>
             </div>
           </button>
@@ -80,8 +85,8 @@ import { RouterLink, RouterLinkActive } from '@angular/router'
 })
 export class Header {
   protected readonly navLinks = [
-    { label: 'Gallery', path: '/pages/gallery', exact: false },
-    { label: 'Categories', path: '/pages/categories', exact: false },
-    { label: 'Places', path: '/pages/places', exact: false },
+    { label: 'Gallery', path: '/app/gallery', exact: false },
+    { label: 'Categories', path: '/app/categories', exact: false },
+    { label: 'Places', path: '/app/places', exact: false },
   ]
 }
