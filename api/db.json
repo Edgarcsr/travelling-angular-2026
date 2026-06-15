@@ -19,6 +19,21 @@
       "id": "53n0jlL1Nxo",
       "name": "Shopping",
       "description": "Buy and travel."
+    },
+    {
+      "name": "Beaches",
+      "description": "Amazing beach destinations",
+      "id": "_Hc-ajNq0x0"
+    },
+    {
+      "name": "Restaurante",
+      "description": "Para comer e beber",
+      "id": "0E2Nl5j8sEA"
+    },
+    {
+      "name": "Restaurante",
+      "description": "🍔🍔",
+      "id": "FvvOzeOk_gQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

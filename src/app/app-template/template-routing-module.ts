@@ -12,6 +12,10 @@ const routes: Routes = [
         loadChildren: () =>
           import('../pages/categories/categories-module').then((m) => m.CategoriesModule),
       },
+      {
+        path: 'places',
+        loadChildren: () => import('../pages/places/places-module').then((m) => m.PlacesModule),
+      },
     ],
   },
 ]
