@@ -1,21 +1,9 @@
-import { Routes } from '@angular/router';
+import { Routes } from '@angular/router'
 
 export const routes: Routes = [
   {
-    path: 'gallery',
-    loadComponent: () => import('./pages/gallery/gallery'),
+    path: 'page',
+    loadChildren: () =>
+      import('./template/template-routing-module').then((m) => m.TemplateRoutingModule),
   },
-  {
-    path: 'categories',
-    loadComponent: () => import('./pages/categories/categories'),
-  },
-  {
-    path: 'places',
-    loadComponent: () => import('./pages/places/places'),
-  },
-  {
-    path: '',
-    redirectTo: '/gallery',
-    pathMatch: 'full',
-  },
-];
+]

@@ -1,18 +1,19 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { Component } from '@angular/core'
+import { RouterLink, RouterLinkActive } from '@angular/router'
 
 @Component({
   selector: 'app-header',
   imports: [RouterLink, RouterLinkActive],
   template: `
-    <header
-      class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100"
-    >
-      <div
-        class="max-w-[1760px] mx-auto px-4 md:px-8 h-16 flex items-center justify-between"
-      >
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+      <div class="max-w-[1760px] mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
         <a routerLink="/" class="flex items-center gap-2 shrink-0" aria-label="Travel App Home">
-          <svg viewBox="0 0 1000 1000" class="h-7 w-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg
+            viewBox="0 0 1000 1000"
+            class="h-7 w-7"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
             <circle cx="500" cy="500" r="500" fill="url(#logo-gradient)" />
             <path d="M350 650 L500 250 L650 650 L500 550 Z" fill="white" />
             <circle cx="500" cy="650" r="60" fill="white" />
@@ -82,5 +83,5 @@ export class Header {
     { label: 'Gallery', path: '/gallery', exact: false },
     { label: 'Categories', path: '/categories', exact: false },
     { label: 'Places', path: '/places', exact: false },
-  ];
+  ]
 }
