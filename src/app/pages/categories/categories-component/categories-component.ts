@@ -1,8 +1,23 @@
 import { Component } from '@angular/core'
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms'
 
 @Component({
   selector: 'app-categories-component',
-  imports: [],
+  imports: [ReactiveFormsModule],
   templateUrl: './categories-component.html',
 })
-export class CategoriesComponent {}
+export class CategoriesComponent {
+  createCategoryForm: FormGroup
+
+  constructor() {
+    this.createCategoryForm = new FormGroup({
+      name: new FormControl('', Validators.required),
+      description: new FormControl('', Validators.required),
+    })
+  }
+
+  onSubmit() {
+    console.log(this.createCategoryForm.value)
+    console.log(this.createCategoryForm.valid)
+  }
+}
