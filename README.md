@@ -1,59 +1,119 @@
-# TravellingAngular2026
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/travelling-angular--2026-ffffff?font=geist&size=lg&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://shieldcn.dev/badge/travelling-angular--2026-111111?font=geist&size=lg&mode=light" />
+  <img alt="travelling-angular-2026" src="https://shieldcn.dev/badge/travelling-angular--2026-111111?font=geist&size=lg" />
+</picture>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.1.
+<p align="center">
+  <img src="https://shieldcn.dev/npm/v/@angular/core.svg?label=Angular&color=e11d48&variant=branded" alt="Angular 22" />
+  <img src="https://shieldcn.dev/npm/v/typescript.svg?label=TypeScript&color=3178c6&variant=branded" alt="TypeScript" />
+  <img src="https://shieldcn.dev/npm/v/tailwindcss.svg?label=Tailwind&color=06b6d4&variant=branded" alt="Tailwind CSS" />
+  <img src="https://shieldcn.dev/badge/json--server-gray?label=API&color=666" alt="json-server" />
+  <img src="https://shieldcn.dev/npm/v/vitest.svg?label=Vitest&color=6bd47c&logo=vitest&variant=branded" alt="Vitest" />
+</p>
 
-## Development server
+<p align="center">
+  <img src="https://shieldcn.dev/badge/build-passing-brightgreen?variant=secondary&size=xs" alt="build passing" />
+  <img src="https://shieldcn.dev/github/stars/anomalyco/opencode.svg?variant=secondary&size=xs&logo=false" alt="stars" />
+  <img src="https://shieldcn.dev/badge/license-MIT-blue?variant=secondary&size=xs&logo=false" alt="license" />
+</p>
 
-To start a local development server, run:
+<p align="center">
+  A modern travel discovery app built with <strong>Angular 22</strong>, featuring a gallery of places, category management, and a responsive card layout.
+</p>
+
+---
+
+## ✨ Features
+
+<div align="center">
+
+| Feature | Description |
+|---------|-------------|
+| 🖼️ **Gallery** | Responsive grid of place cards with images, descriptions, and category badges |
+| 📂 **Categories** | Create and manage travel categories (beaches, mountains, restaurants, etc.) |
+| 📍 **Places** | Add new places with name, image, description, and category assignment |
+| ⚡ **Lazy Loading** | Each feature route is lazy-loaded for optimal performance |
+| 🌙 **Dark Mode Ready** | UI adapts to system color scheme preference |
+
+</div>
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://shieldcn.dev/badge/Framework-Angular%2022-e11d48?split=true&labelColor=111&color=e11d48&font=geist" alt="Angular 22" />
+  <img src="https://shieldcn.dev/badge/Language-TypeScript%206-3178c6?split=true&labelColor=111&color=3178c6&font=geist" alt="TypeScript 6" />
+  <img src="https://shieldcn.dev/badge/Styling-Tailwind%20CSS%204-06b6d4?split=true&labelColor=111&color=06b6d4&font=geist" alt="Tailwind CSS 4" />
+  <img src="https://shieldcn.dev/badge/API-json--server-666?split=true&labelColor=111&color=666&font=geist" alt="json-server" />
+  <img src="https://shieldcn.dev/badge/Testing-Vitest-6bd47c?split=true&labelColor=111&color=6bd47c&font=geist" alt="Vitest" />
+</p>
+
+## 🚀 Quick Start
 
 ```bash
-ng serve
+# Install dependencies
+npm install
+
+# Start the API server (json-server on :3000)
+npm run server
+
+# In another terminal, start the dev server (Angular on :4200)
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open **http://localhost:4200/app/gallery** to explore the app.
 
-## Code scaffolding
+## 📁 Project Structure
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+src/
+├── app/
+│   ├── app-template/       # Layout shell (header, footer, routing)
+│   │   └── layout/
+│   ├── pages/
+│   │   ├── gallery/        # Gallery feature (lazy)
+│   │   ├── categories/     # Categories CRUD (lazy)
+│   │   └── places/         # Places form (lazy)
+│   ├── app.ts
+│   └── app.routes.ts
+├── index.html
+├── main.ts
+└── styles.css
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📜 Available Scripts
 
-```bash
-ng generate --help
-```
+| Script | Description |
+|--------|-------------|
+| `npm start` | Start Angular dev server on `:4200` |
+| `npm run server` | Start json-server API on `:3000` |
+| `npm run build` | Production build |
+| `npm test` | Run unit tests with Vitest |
+| `npm run watch` | Watch mode for development |
 
-## Building
+## 🧱 Architecture
 
-To build the project run:
+- **Standalone components** — Angular 20+ default, no NgModules needed for components
+- **Signals** — Reactive state management with `signal()`, `computed()`, and `toSignal()`
+- **Reactive Forms** — Type-safe forms with `FormGroup` and `FormControl`
+- **Lazy Loading** — Feature modules loaded on demand via `loadChildren`
+- **Tailwind CSS 4** — Utility-first styling with the latest PostCSS pipeline
 
-```bash
-ng build
-```
+## 📸 Gallery Preview
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The gallery displays places in a responsive grid (1–4 columns) with:
 
-## Running unit tests
+- Full-bleed images with hover zoom effect
+- Category badge (color-coded pill)
+- Description with line-clamp truncation
+- Empty state message when no places exist
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## 🤝 Contributing
 
-```bash
-ng test
-```
+Contributions are welcome! Feel free to open issues or submit PRs.
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+<p align="center">
+  <sub>Built with ❤️ using Angular 22 · TypeScript 6 · Tailwind CSS 4</sub>
+</p>
