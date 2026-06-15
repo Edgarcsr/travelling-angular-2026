@@ -17,8 +17,12 @@ export class CategoriesComponent {
   }
 
   onSubmit() {
+    this.createCategoryForm.markAllAsTouched()
+
+    if (this.createCategoryForm.invalid) {
+      return
+    }
     console.log(this.createCategoryForm.value)
-    console.log(this.createCategoryForm.valid)
   }
 
   isFieldInvalid(fieldName: string): boolean {
