@@ -1,4 +1,41 @@
 {
+  "places": [
+    {
+      "id": "1",
+      "name": "Copacabana Beach",
+      "description": "One of the most famous beaches in the world, located in Rio de Janeiro, Brazil.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600",
+      "categoryId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Swiss Alps",
+      "description": "Breathtaking mountain range in Switzerland, perfect for hiking and skiing.",
+      "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600",
+      "categoryId": "2"
+    },
+    {
+      "id": "3",
+      "name": "Noma Restaurant",
+      "description": "World-renowned restaurant in Copenhagen known for its innovative Nordic cuisine.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600",
+      "categoryId": "3"
+    },
+    {
+      "id": "4",
+      "name": "Bondi Beach",
+      "description": "Iconic Australian beach with golden sand and excellent surf conditions.",
+      "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600",
+      "categoryId": "1"
+    },
+    {
+      "id": "5",
+      "name": "Mallaig",
+      "description": "A charming fishing village in Scotland with stunning coastal views.",
+      "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "categoryId": "2"
+    }
+  ],
   "categories": [
     {
       "id": "1",
@@ -14,26 +51,6 @@
       "id": "3",
       "name": "Restaurants",
       "description": "Food and dining destinations"
-    },
-    {
-      "id": "53n0jlL1Nxo",
-      "name": "Shopping",
-      "description": "Buy and travel."
-    },
-    {
-      "name": "Beaches",
-      "description": "Amazing beach destinations",
-      "id": "_Hc-ajNq0x0"
-    },
-    {
-      "name": "Restaurante",
-      "description": "Para comer e beber",
-      "id": "0E2Nl5j8sEA"
-    },
-    {
-      "name": "Restaurante",
-      "description": "🍔🍔",
-      "id": "FvvOzeOk_gQ"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

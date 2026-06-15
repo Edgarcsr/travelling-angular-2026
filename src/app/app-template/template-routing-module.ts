@@ -7,15 +7,20 @@ const routes: Routes = [
     path: '',
     component: Layout,
     children: [
-      {
-        path: 'categories',
-        loadChildren: () =>
-          import('../pages/categories/categories-module').then((m) => m.CategoriesModule),
-      },
-      {
-        path: 'places',
-        loadChildren: () => import('../pages/places/places-module').then((m) => m.PlacesModule),
-      },
+    {
+      path: 'gallery',
+      loadChildren: () =>
+        import('../pages/gallery/gallery-module').then((m) => m.GalleryModule),
+    },
+    {
+      path: 'categories',
+      loadChildren: () =>
+        import('../pages/categories/categories-module').then((m) => m.CategoriesModule),
+    },
+    {
+      path: 'places',
+      loadChildren: () => import('../pages/places/places-module').then((m) => m.PlacesModule),
+    },
     ],
   },
 ]

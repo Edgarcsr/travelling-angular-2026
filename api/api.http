@@ -48,7 +48,8 @@ Content-Type: application/json
 {
   "name": "Copacabana Beach",
   "description": "Famous beach in Rio de Janeiro",
-  "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+  "categoryId": "1"
 }
 
 ### Update a place
@@ -58,7 +59,8 @@ Content-Type: application/json
 {
   "name": "Ipanema Beach",
   "description": "Trendy beach in Rio",
-  "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+  "categoryId": "1"
 }
 
 ### Delete a place

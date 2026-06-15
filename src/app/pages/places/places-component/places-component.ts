@@ -1,5 +1,8 @@
-import { Component } from '@angular/core'
+import { Component, inject } from '@angular/core'
+import { toSignal } from '@angular/core/rxjs-interop'
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms'
+import { CategoryService } from '../../categories/category-service'
+import { Place } from '../place'
 import { PlacesService } from '../places-service'
 
 @Component({
@@ -8,15 +11,17 @@ import { PlacesService } from '../places-service'
   templateUrl: './places-component.html',
 })
 export class PlacesComponent {
-  createPlaceForm: FormGroup
+  private placesService = inject(PlacesService)
+  private categoriesService = inject(CategoryService)
 
-  constructor(private placesService: PlacesService) {
-    this.createPlaceForm = new FormGroup({
-      name: new FormControl('', Validators.required),
-      description: new FormControl('', Validators.required),
-      image: new FormControl('', Validators.required),
-    })
-  }
+  categories = toSignal(this.categoriesService.getCategories(), { initialValue: [] })
+
+  createPlaceForm = new FormGroup({
+    name: new FormControl('', Validators.required),
+    description: new FormControl('', Validators.required),
+    image: new FormControl('', Validators.required),
+    categoryId: new FormControl('', Validators.required),
+  })
 
   onSubmit() {
     this.createPlaceForm.markAllAsTouched()
@@ -24,13 +29,10 @@ export class PlacesComponent {
     if (this.createPlaceForm.invalid) {
       return
     }
-    this.placesService.savePlace(this.createPlaceForm.value).subscribe({
-      next: () => {
-        this.createPlaceForm.reset()
-      },
-      error: (error) => {
-        console.error('Error saving place:', error)
-      },
+    const { name, description, image, categoryId } = this.createPlaceForm.value
+    const place = new Place(name!, description!, image!, categoryId!)
+    this.placesService.savePlace(place).subscribe({
+      next: () => this.createPlaceForm.reset(),
     })
   }
 
