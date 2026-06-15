@@ -20,4 +20,9 @@ export class CategoriesComponent {
     console.log(this.createCategoryForm.value)
     console.log(this.createCategoryForm.valid)
   }
+
+  isFieldInvalid(fieldName: string): boolean {
+    const field = this.createCategoryForm.get(fieldName)
+    return !!(field && field.invalid && (field.dirty || field.touched))
+  }
 }

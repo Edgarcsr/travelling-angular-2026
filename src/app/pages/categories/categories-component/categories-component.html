@@ -12,7 +12,9 @@
         class="mt-1 block w-full rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-900 placeholder-gray-400"
         formControlName="name"
       />
-      <span class="text-xs text-red-500">Required</span>
+      @if (isFieldInvalid('name')) {
+        <span class="text-xs text-red-500">Required</span>
+      }
     </div>
 
     <div>
@@ -26,7 +28,9 @@
         class="mt-1 block w-full rounded-lg border border-gray-300 px-4 py-2 text-sm text-gray-900 placeholder-gray-400 resize-y"
         formControlName="description"
       ></textarea>
-      <span class="text-xs text-red-500">Required</span>
+      @if (isFieldInvalid('description')) {
+        <span class="text-xs text-red-500">Required</span>
+      }
     </div>
 
     <button
