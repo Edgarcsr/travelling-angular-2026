@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:3000
+
+### List all categories
+GET {{baseUrl}}/categories
+
+### Get category by ID
+GET {{baseUrl}}/categories/1
+
+### Create a new category
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+  "name": "Beaches",
+  "description": "Amazing beach destinations"
+}
+
+### Update a category
+PUT {{baseUrl}}/categories/1
+Content-Type: application/json
+
+{
+  "name": "Tropical Beaches",
+  "description": "Paradise beach destinations"
+}
+
+### Delete a category
+DELETE {{baseUrl}}/categories/1

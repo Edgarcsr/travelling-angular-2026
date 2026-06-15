@@ -1,4 +1,4 @@
-export class CategoriesComponent {
+export class Categorie {
   id: string
   name: string
   description: string

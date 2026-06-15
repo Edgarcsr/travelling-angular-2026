@@ -1,0 +1,25 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Beaches",
+      "description": "Places by the sea"
+    },
+    {
+      "id": "2",
+      "name": "Mountains",
+      "description": "High altitude destinations"
+    },
+    {
+      "id": "3",
+      "name": "Restaurants",
+      "description": "Food and dining destinations"
+    },
+    {
+      "id": "53n0jlL1Nxo",
+      "name": "Shopping",
+      "description": "Buy and travel."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
