@@ -3,13 +3,13 @@ import { Injectable } from '@angular/core'
 import { Observable } from 'rxjs'
 import { Categorie } from './categorie'
 
-@Injectable()
-export class CategorieServiceTs {
+@Injectable({ providedIn: 'root' })
+export class CategorieService {
   constructor(private client: HttpClient) {}
   saveCategorie(categorie: Categorie): Observable<Categorie> {
-    return this.client.post<Categorie>('/api/categories', categorie)
+    return this.client.post<Categorie>('http://localhost:3000/categories', categorie)
   }
   getCategories(): Observable<Categorie[]> {
-    return this.client.get<Categorie[]>('/api/categories')
+    return this.client.get<Categorie[]>('http://localhost:3000/categories')
   }
 }

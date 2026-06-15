@@ -1,5 +1,6 @@
 import { Component } from '@angular/core'
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms'
+import { CategorieService } from '../categorie-service'
 
 @Component({
   selector: 'app-categories-component',
@@ -9,7 +10,7 @@ import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angula
 export class CategoriesComponent {
   createCategoryForm: FormGroup
 
-  constructor() {
+  constructor(private categorieService: CategorieService) {
     this.createCategoryForm = new FormGroup({
       name: new FormControl('', Validators.required),
       description: new FormControl('', Validators.required),
@@ -22,7 +23,14 @@ export class CategoriesComponent {
     if (this.createCategoryForm.invalid) {
       return
     }
-    console.log(this.createCategoryForm.value)
+    this.categorieService.saveCategorie(this.createCategoryForm.value).subscribe({
+      next: (categorie) => {
+        this.createCategoryForm.reset()
+      },
+      error: (error) => {
+        console.error('Error saving categorie:', error)
+      },
+    })
   }
 
   isFieldInvalid(fieldName: string): boolean {
